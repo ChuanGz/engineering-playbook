@@ -149,3 +149,8 @@ Read [Contributing](CONTRIBUTING.md) for a small path from observation to useful
 ## License
 
 Licensed under the [MIT License](LICENSE).
+
+## Related Playbooks
+
+- [AI Engineering Playbook](https://github.com/ChuanGz/ai-playbook) — architecture decisions, evaluation, release gates, and operations for AI systems.
+- [Production Engineering](https://github.com/ChuanGz/production-engineering) — scaling, observability, incident response, and reproducible workload contracts.
